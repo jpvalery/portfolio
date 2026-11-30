@@ -62,7 +62,7 @@ export function GET() {
 		link(
 			"Monobath",
 			SITE.links.monobath,
-			"A Mac app Jp builds that converts camera scans of film negatives into photos.",
+			"An app for Mac, iPhone and iPad that Jp builds. It converts camera scans of film negatives into photos.",
 		),
 		"",
 	].join("\n");
